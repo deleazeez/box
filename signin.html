@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIGN IN PAGE</title>
+    <link rel="stylesheet" href="./signin.css">
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="./signin.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script defer src="./signin.js"></script>
+</head>
+<body class="bg-black min-h-screen flex items-center overflow-hidden justify-center ml-[9rem]">
+   
+  <main class="relative w-[60rem] h-[25rem] flex">
+         <section class="w-[26rem] h-[25rem] bg-white flex flex-col items-center rounded-[0.9rem] space-y-4 pt-11">
+            <h1 class="text-[22px] text-gray-500 font-bold">Sign In</h1>
+            <ul class="flex gap-3">
+                <a class="w-[2rem] h-[2rem] border-1 flex items-center justify-center text-[20px] text-gray-300 rounded-[0.1rem]" href=""><i class="fa-brands fa-google"></i></a>
+
+                <a class="w-[2rem] h-[2rem] border-1 flex items-center justify-center text-[20px] text-gray-300 rounded-[0.1rem]" href=""><i class="fa-brands fa-facebook-f"></i></a>
+
+              <a class="w-[2rem] h-[2rem] border-1 flex items-center justify-center text-[20px] text-gray-300 rounded-[0.1rem]" href=""><i class="fa-brands fa-github"></i></a>
+
+                <a class="w-[2rem] h-[2rem] border-1 flex items-center justify-center text-[20px] text-gray-300 rounded-[0.1rem]" href=""><i class="fa-brands fa-linkedin-in"></i></a>
+            </ul>
+
+            <small>Sign in With Email & Password</small>
+
+           <form class="space-y-2.5 flex flex-col items-center">
+             <input id="userEmail" class="w-[20rem] h-[2rem] pl-2 border-none outline-none rounded-[0.4rem] text-[10px] bg-gray-300" placeholder="Enter-mail" type="text">
+             <input id="userPassword" class="w-[20rem] h-[2rem] pl-2 border-none outline-none rounded-[0.4rem] text-[10px] bg-gray-300" placeholder="Enter Password" type="text">
+           </form>
+
+           <p>Forget Password?</p>
+
+           <button onclick="login()" id="loginBtn" class="w-[10rem] h-[2rem] cursor-pointer text-[10px] text-white bg-red-600 rounded-[0.4rem]">SIGN IN</button>
+        </section>
+
+
+
+
+
+         <section class="w-[26rem] h-[25rem] absolute left-97 flex flex-col items-center space-y-4 bg-red-600 pt-35 rounded-[0.9rem]">
+            <h1 class="text-[22px] text-white font-bold">Hello World</h1>
+           
+
+            <small class="text-white font-light">Sign up now and enjoy our site</small>
+
+          
+
+           <button class="w-[7rem] h-[2rem] cursor-pointer border-1 border-white text-[10px] font-bold text-white bg-red-600 rounded-[0.4rem]">SIGN UP</button>
+        </section>
+    
+    
+    </main>
+
+       
+</body>
+</html>
